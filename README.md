@@ -14,7 +14,23 @@
 - 🎓 I'm a **Computer Science & Statistics** student who genuinely enjoys technology.
 - 🛠️ I'm into software development, computer hardware, Linux and networking, and I like figuring out how things work behind the scenes.
 - 🔧 I enjoy troubleshooting, trying out different technologies and building my own projects, especially ones that bring **hardware and software together**.
-- 🧰 Tools of the trade: `Python` · `C` · `JavaScript` · `TypeScript` · `Kotlin` · `R` · `Bash` · `React` · `Electron` · `Android` · `Linux` · `Git` · `Networking`
+- 🧰 **Tools of the trade:**
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-161b22?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python"/>
+  <img src="https://img.shields.io/badge/C-161b22?style=for-the-badge&logo=c&logoColor=A8B9CC" alt="C"/>
+  <img src="https://img.shields.io/badge/JavaScript-161b22?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/TypeScript-161b22?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/Kotlin-161b22?style=for-the-badge&logo=kotlin&logoColor=7F52FF" alt="Kotlin"/>
+  <img src="https://img.shields.io/badge/R-161b22?style=for-the-badge&logo=r&logoColor=276DC3" alt="R"/>
+  <img src="https://img.shields.io/badge/Bash-161b22?style=for-the-badge&logo=gnubash&logoColor=4EAA25" alt="Bash"/>
+  <img src="https://img.shields.io/badge/React-161b22?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/Electron-161b22?style=for-the-badge&logo=electron&logoColor=47848F" alt="Electron"/>
+  <img src="https://img.shields.io/badge/Android-161b22?style=for-the-badge&logo=android&logoColor=3DDC84" alt="Android"/>
+  <img src="https://img.shields.io/badge/Linux-161b22?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux"/>
+  <img src="https://img.shields.io/badge/Git-161b22?style=for-the-badge&logo=git&logoColor=F05032" alt="Git"/>
+  <img src="https://img.shields.io/badge/Networking-161b22?style=for-the-badge&logo=wireshark&logoColor=1679A7" alt="Networking"/>
+</p>
 - 🚧 Currently working on: **Oraimo Sound for PC**
 
 <br>
