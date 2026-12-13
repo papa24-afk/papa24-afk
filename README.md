@@ -19,8 +19,6 @@
 
 <br>
 
-<p align="center"><b>Hello, World() — welcome to the training ground 🇬🇭 · train with me!</b></p>
-
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/papa24-afk/papa24-afk/output/github-contribution-grid-snake-dark.svg"/>
